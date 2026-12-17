@@ -1,26 +1,30 @@
-## 👋 Hi there! Welcome to meet Obelisk labs.
+## 👋 Welcome to Obelisk Labs
 
-Obelisk Labs - Modular Network Frontier Lab
+**Obelisk Labs** builds modular Web3 & AI infrastructure, on-chain application frameworks, and interactive worlds.
 
-🚀 We're a team of passionate developers who love to build awesome things with code. Our focus is on creating high-quality, scalable Web3 infrastructure that solves real-world problems by the blockchain technology.
+### 🚀 Product Matrix
 
-🤝 We're also big believers in collaboration and community. We love working with other developers and sharing our knowledge and experience. If you're interested in contributing to any of our projects, please don't hesitate to get in touch!
+| Product | Description | Links |
+| :--- | :--- | :--- |
+| **Dubhe Engine** | Open-source, high-performance engine for real-time Move & multi-chain on-chain applications | [Website](https://dubhe.obelisk.build/) · [GitHub](https://github.com/0xobelisk/dubhe) |
+| **Dubhe Wallet** | Multi-surface Web3 wallet for the Dubhe & Sui ecosystem | [App](https://wallet.dubhe.obelisk.build/) |
+| **Dubhe Scan** | Real-time blockchain explorer and indexing portal for Dubhe | [Explorer](https://dubhe-scan.obelisk.build/) |
+| **Numeron** | On-chain AI RPG & interactive world built on Dubhe and Sui | [Website](https://numeron.world/) |
+| **Merak** | DeFi liquidity hub built on Dubhe Engine | [App](https://merak.obelisk.build/) · [GitHub](https://github.com/0xobelisk/merak) |
+| **Obelisk AI Gateway** | Unified AI model routing gateway and developer portal | [Portal](https://ai-gateway.obelisk.build/) |
 
-📫 You can reach us through Website, Github, Discord, Twitter We'd love to hear from you!
+### 📦 Featured Open-Source Repositories
 
-* [Website](https://obelisk.build)
-* [Telegram](https://t.me/obeliskengine)
-* [Discord](https://discord.gg/nveFk3p6za)
-* [Twitter](https://x.com/0xObeliskLabs)
+- [`0xobelisk/dubhe`](https://github.com/0xobelisk/dubhe) — Core Dubhe Engine toolchains, Move framework, CLI, and indexing libraries.
+- [`0xobelisk/dubhe-website`](https://github.com/0xobelisk/dubhe-website) — Official website for Dubhe Engine.
+- [`0xobelisk/merak`](https://github.com/0xobelisk/merak) — DeFi liquidity hub built on Dubhe.
 
-## Repositories
+### 🔗 Links & Community
 
-* [dubhe](https://github.com/0xobelisk/dubhe) is a modular move application creation engine composed of a series of toolchains and libraries.
-* [merak](https://github.com/0xobelisk/merak) is a privacy-preserving DeFi liquidity hub built on dubhe engine.
-* [phad](https://github.com/0xobelisk/phad) is a privacy-first framework for building confidential Move applications with ZK and FHE technologies by cyferio sdk.
-## Links
+- **Obelisk Website**: [obelisk.build](https://obelisk.build/)
+- **Documentation**: [obelisk.build/docs](https://obelisk.build/docs)
+- **X (Twitter)**: [@0xObeliskLabs](https://x.com/0xObeliskLabs)
+- **Discord**: [discord.gg/nveFk3p6za](https://discord.gg/nveFk3p6za)
+- **Telegram**: [t.me/obeliskengine](https://t.me/obeliskengine)
 
-* [Obelisk Website](https://obelisk.build/) The official documentation site for the Obelisk Engine, for learning how to develop.
-* [Obelisk Tower](https://obelisklabs.notion.site/Obelisk-Tower-3e5bc4006a0d406ba3bb1253f0180abe?pvs=4) Obelisk Tower is a modular ecosystem builder community built around the Obelisk Engine, welcoming developers, designers, researchers, and more to join us in creating the ecosystem. If you have any questions free to join the Discord.
-
-Thanks for visiting our profile, and happy coding! 😊
+Thanks for visiting — happy building!
